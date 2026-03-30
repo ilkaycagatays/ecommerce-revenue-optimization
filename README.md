@@ -78,3 +78,5 @@ ecommerce-revenue-optimization/
 data/online_retail_II.csv
 ecommerce.db
 .ipynb_checkpoints/
+<img width="1149" height="722" alt="image" src="https://github.com/user-attachments/assets/569b0b98-5254-4102-9fe4-4b6e371f4f56" />
+
